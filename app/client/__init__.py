@@ -1,0 +1,1 @@
+"""Client helpers for Elasticsearch connectivity."""

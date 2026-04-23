@@ -1,0 +1,8 @@
+Archives/
+archives/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+.env
+**/app/sessions
